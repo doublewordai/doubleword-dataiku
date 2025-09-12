@@ -58,11 +58,10 @@ SHOW ENDPOINTS IN SERVICE TAKEOFF_SERVICE;
 
 1. Click on your profile icon and navigate to `Profile and Settings`.
 
-![credentials image](assets/oauth-2.png)
-
 2. Go to the `Credentials` section. You should see a screen similar to this:
 
-![credentials](assets/oauth-3.png)
+<img width="1489" height="769" alt="Screenshot 2025-09-12 at 12 04 44 PM" src="https://github.com/user-attachments/assets/76512af8-869e-4825-af37-ab3405ae4d77" />
+
 
 3. Click the edit icon next to the credentials.
 4. Click "OK". This should redirect you to the Snowflake SSO login page:
