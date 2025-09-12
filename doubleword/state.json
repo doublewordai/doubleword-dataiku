@@ -1,0 +1,12 @@
+{
+  "actions": [
+    {
+      "ts": 1757618649206,
+      "action": "INSTALL",
+      "user": "admin"
+    }
+  ],
+  "gitState": {
+    "enabled": false
+  }
+}
