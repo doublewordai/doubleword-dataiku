@@ -1,0 +1,53 @@
+/* This file is the descriptor for custom LLM llm-connector */
+{
+  "meta" : {
+    // label: name of the LLM as displayed, should be short
+    "label": "Doubleword Connector with Snowflake Integration",
+
+    // description: longer string to help end users understand what this LLM does.
+    "description": "Use this connector to connect to Doubleword models hosted on Snowflake",
+
+    // icon: must be one of the FontAwesome 5.15.4 icons, complete list here at https://fontawesome.com/v5/docs/
+    "icon": "icon-rocket"
+  },
+
+  /* params:
+  DSS will generate a form from this list of requested parameters.
+  Your component code can then access the value provided by users using the "name" field of each parameter.
+
+  Available parameter types include:
+  STRING, INT, DOUBLE, BOOLEAN, DATE, SELECT, TEXTAREA, PRESET and others.
+
+  For the full list and for more details, see the documentation: https://doc.dataiku.com/dss/latest/plugins/reference/params.html
+  */
+ "params": [
+    {
+      "name": "oauth",
+      "label": "Snowflake Preset",
+      "type": "PRESET",
+      "parameterSetId": "oauth-credentials",
+      "mandatory": false
+    },
+    {
+      "name": "account_url",
+      "label": "Snowflake Account URL",
+      "type": "STRING",
+      "description": "Your snowflake account URL e.g. https://ACCOUNT_ID.prod3.us-west-2.aws.snowflakecomputing.co",
+      "mandatory": true
+    },
+    {
+      "name": "endpoint_url",
+      "label": "Snowflake Ingress URL",
+      "type": "STRING",
+      "description": "The endpoint on which the inference server is hosted e.g. https://<Ingress-ID>.snowflakecomputing.app",
+      "mandatory": true
+    },
+    {
+      "name": "model",
+      "label": "Model Name",
+      "type": "STRING",
+      "description": "The huggingface model ID (e.g. google/gemma)",
+      "mandatory": true
+    }
+  ]
+}
