@@ -42,7 +42,7 @@ SHOW ENDPOINTS IN SERVICE TAKEOFF_SERVICE;
 2. Find the "Doubleword Connector" plugin.
 3. Click on "Settings" and select "Snowflake login with SSO".
 
-   ![plugin settings image](assets/oauth-1.png)
+<img width="1489" height="769" alt="Screenshot 2025-09-12 at 12 04 44 PM" src="https://github.com/user-attachments/assets/76512af8-869e-4825-af37-ab3405ae4d77" />
 
 4. Fill out the form with the information gathered in Step 0:
 
@@ -58,13 +58,13 @@ SHOW ENDPOINTS IN SERVICE TAKEOFF_SERVICE;
 
 1. Click on your profile icon and navigate to `Profile and Settings`.
 
-2. Go to the `Credentials` section. You should see a screen similar to this:
+<img width="618" height="486" alt="oauth-2" src="https://github.com/user-attachments/assets/252b112d-3734-41dc-88ee-0f694d2a3d8d" />
 
-<img width="1489" height="769" alt="Screenshot 2025-09-12 at 12 04 44 PM" src="https://github.com/user-attachments/assets/76512af8-869e-4825-af37-ab3405ae4d77" />
+3. Go to the `Credentials` section. You should see a screen similar to this:
 
+<img width="1270" height="690" alt="Screenshot 2025-09-12 at 12 07 18 PM" src="https://github.com/user-attachments/assets/7c3df0a5-36f4-44e2-83fa-dde7dbe33cbb" />
 
-3. Click the edit icon next to the credentials.
-4. Click "OK". This should redirect you to the Snowflake SSO login page:
+4. Click the blue "Connect" Button which should redirect you to the Snowflake SSO login page:
 
 ![SSO login image](assets/oauth-4.png)
 
@@ -74,12 +74,14 @@ SHOW ENDPOINTS IN SERVICE TAKEOFF_SERVICE;
 
 Now that authentication is set up, we can create a connection as usual. You should see a form similar to this:
 
-![Connection](assets/oauth-5.png)
+<img width="756" height="653" alt="Screenshot 2025-09-12 at 12 08 54 PM" src="https://github.com/user-attachments/assets/3fbdcbf6-2868-498e-b3dd-309d6c3b9486" />
+
 
 Fill in the following fields with the correct information:
 
 - **Snowflake Preset:** Select the preset we created in Step 1.
-- **Endpoint URL:** Enter the Takeoff ingress URL provided by the Snowpark Container Service.
 - **Snowflake Account URL:** Use the Snowflake account URL obtained in Step 0.
+- **Snowflake Ingress URL:** Enter the Takeoff ingress URL provided by the Snowpark Container Service.
+- **Model Name:** Enter the model name you used when spinning up your takeoff service.
 
 With the connection established, you can now run LLM mesh using Dataiku with Snowflake as the compute provider.
